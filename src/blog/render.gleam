@@ -12,10 +12,10 @@ import lustre/vdom/vnode
 import tom
 
 const catppuccin_styles_url =
-  "https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css"
+  "https://cdn.jsdelivr.net/npm/@catppuccin/palette@1.8.0/css/catppuccin.css"
 
 const catppuccin_styles_checksum =
-  "sha512-rostBe3y8SV6rNeApitsio4hw7OxN4yIdzrVdtbad5zUkoYk3+EicAFjt2zHsHC0LvxTuTFdRFWTbwokYPbDMg=="
+  "sha512-Ac+P05DKZv9Q/cnI6ywZcKkPH/R778ovEG7KCA2i1vnZRZ6kDKSGJD3anbouxiWtPFWJKgCpWmNlQ/XzfiAnag=="
 
 const mathjax_url =
   "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.min.js"

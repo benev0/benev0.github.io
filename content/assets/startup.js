@@ -5,5 +5,5 @@ if (colorTheme === null) {
 }
 else {
   document.documentElement.dataset.appliedMode = "set"
-  document.documentElement.dataset.theme = preferDark;
+  document.documentElement.dataset.theme = colorTheme;
 }
