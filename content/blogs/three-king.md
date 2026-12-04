@@ -52,7 +52,7 @@ Jokers are not wild. Jokers may pair. Jokers are considered to have the suits of
 - Flush:
     Five cards of the same suit.
 - Strait:
-    Five cards of sequential value.
+    Five cards of sequential value (Jokers not included.)
 
 When comparing poker hands compare major components before minor ones.
 
@@ -71,3 +71,60 @@ Values ascend from lowest to highest in the order 2 to 10, followed in order by 
 
 - Black 2nt
 - Red 1st
+
+## Example Play
+
+Players Alice, Bob and Charlie begin by ordering themselves landing incidentally on alphabetical order. Alice shuffles the deck including the two Jokers and deals that deck to all three players.
+
+### Starting
+
+- Bob starts by playing a pair including the lowest card in the game 2♦ along with 2♥.
+- Charlie plays a higher pair of 2♠ and 2♣.
+- Alice has multiple triples and pairs but elects to pass saving these for poker hands.
+- Bob Plays a J♥ and J♠.
+- Charlie Plays A♣ and A♦.
+- Bob passes.
+- Charlie Passes.
+
+### Second Trick
+
+- Charlie starts the next trick by playing 3♦.
+- Alice plays 4♦.
+- Bob plays J♦.
+- Charlie plays Red Joker.
+- Alice passes.
+- Bob Passes.
+- Charlie Passes.
+
+### Third Trick
+
+- Charlie plays the spade flush.
+- Alice plays the full house.
+- Bob passes
+- Charlie plays a 4 of a kind.
+- Alice passes.
+- Charlie passes.
+
+### Fourth Trick
+
+- Charlie starts the next trick with black joker.
+- Alice passes.
+- Bob Passes.
+- Charlie passes.
+
+### Fifth Trick
+
+- Charlie starts the next trick with the 5♦.
+- Charlie having shed all cards becomes the Big Winner.
+- Perfect information is now available to the remaining players.
+- Play proceeds between Alice and Bob. Bob may play or pass on the 5♦.
+
+## Rule variants
+
+### Card Order
+
+Alterations to the card ordering have been made to the rules above. Value ordering cards was originally 4 to 10, J, Q, K, A, 2, 3, Joker. This only has play implications if ordered hands the straits may only be constructed as previously. Meaning that the strait 2, 3, 4, 5, 6 is the highest strait. This is followed by 3, 4, 5, 6, 7 and then 10, J, Q, K, A.
+
+### Next player
+
+Once one player exits the round. If no other player can or is willing to play on that trick giving the next player in turn order the trick can feel like giving an arbitrary advantage. Bidding with the lowest card is another option. The player with the most ore fewest cards remaining could also be selected.
