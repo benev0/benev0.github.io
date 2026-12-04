@@ -11,13 +11,17 @@ import lustre/ssg/djot
 import lustre/vdom/vnode
 import tom
 
-const catppuccin_styles_url = "https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css"
+const catppuccin_styles_url =
+  "https://cdn.jsdelivr.net/npm/@catppuccin/palette/css/catppuccin.css"
 
-const catppuccin_styles_checksum = "sha512-rostBe3y8SV6rNeApitsio4hw7OxN4yIdzrVdtbad5zUkoYk3+EicAFjt2zHsHC0LvxTuTFdRFWTbwokYPbDMg=="
+const catppuccin_styles_checksum =
+  "sha512-rostBe3y8SV6rNeApitsio4hw7OxN4yIdzrVdtbad5zUkoYk3+EicAFjt2zHsHC0LvxTuTFdRFWTbwokYPbDMg=="
 
-const mathjax_url = "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.min.js"
+const mathjax_url =
+  "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.min.js"
 
-const mathjax_checksum = "sha512-NeVoktJi40j3sJ3ynBJtnDopGJhgZlWPH98HrsbZKIYPF58A//qjH0thBNZ0qHtEAuAYwcdrLRz7dlagL88xLg=="
+const mathjax_checksum =
+  "sha512-NeVoktJi40j3sJ3ynBJtnDopGJhgZlWPH98HrsbZKIYPF58A//qjH0thBNZ0qHtEAuAYwcdrLRz7dlagL88xLg=="
 
 fn include_styles_and_scripts(
   page: List(vnode.Element(a)),
