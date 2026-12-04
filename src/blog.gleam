@@ -31,7 +31,7 @@ pub fn main() -> Nil {
     wisp_mist.handler(handle_request(_, dir), wisp.random_string(10))
     |> mist.new
     |> mist.port(4200)
-    |> mist.start_http
+    |> mist.start
 
   // rebuild on notify
   use <- run_forever(subj)

@@ -14,11 +14,13 @@
       devShells.${system}.default =
         pkgs.mkShell {
           buildInputs = [
-            pkgs.erlang_27
+            # These need to be reviewed.
+            # Changes to how gleam is packaged may make most of these obsolete.
+            pkgs.beam29Packages.erlang
             pkgs.gleam
-            pkgs.rebar3
-            pkgs.elixir
-            pkgs.glas
+            pkgs.beam29Packages.rebar3
+            pkgs.beam29Packages.elixir
+            # pkgs.glas
             pkgs.vscode-extensions.gleam.gleam
             pkgs.inotify-tools
           ];
